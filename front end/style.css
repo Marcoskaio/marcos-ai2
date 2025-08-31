@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0d0d0d;
+  color: #fff;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(90deg, #0077ff, #00ffaa);
+  width: 100%;
+  color: #000;
+  border-bottom: 2px solid #00ffaa;
+}
+
+.chat-box {
+  flex: 1;
+  width: 100%;
+  max-width: 700px;
+  padding: 20px;
+  overflow-y: auto;
+  background: #1a1a1a;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.msg {
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  line-height: 1.4em;
+  max-width: 80%;
+}
+
+.user-msg {
+  background: #0077ff;
+  color: white;
+  align-self: flex-end;
+  text-align: right;
+}
+
+.bot-msg {
+  background: #333;
+  color: #00ffaa;
+  align-self: flex-start;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.input-area button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #00ffaa;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.input-area button:hover {
+  background: #00cc88;
+}
